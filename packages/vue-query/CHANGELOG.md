@@ -1,5 +1,13 @@
 # @tanstack/vue-query
 
+## 5.109.1
+
+### Patch Changes
+
+- [#12926](https://github.com/TanStack/query/pull/12926) [`c8678f3`](https://github.com/TanStack/query/commit/c8678f38d853c34836639710d62613cdefc8bc77) - Apply filters returned by a getter in `queryClient.invalidateQueries` so unrelated queries are no longer invalidated or refetched.
+- Updated dependencies []:
+  - @tanstack/query-core@5.109.1
+
 ## 5.109.0
 
 ### Patch Changes

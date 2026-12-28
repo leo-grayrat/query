@@ -1,5 +1,13 @@
 # @tanstack/query-async-storage-persister
 
+## 5.109.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/query-core@5.109.1
+  - @tanstack/query-persist-client-core@5.109.1
+
 ## 5.109.0
 
 ### Patch Changes
